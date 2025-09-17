@@ -1,0 +1,648 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] --------------------< com.example:hexagonal-orders >--------------------
+[INFO] Building hexagonal-orders 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] >>> spring-boot:3.5.5:run (default-cli) > test-compile @ hexagonal-orders >>>
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ hexagonal-orders ---
+[INFO] Copying 1 resource from src/main/resources to target/classes
+[INFO] Copying 1 resource from src/main/resources to target/classes
+[INFO] 
+[INFO] --- compiler:3.14.0:compile (default-compile) @ hexagonal-orders ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ hexagonal-orders ---
+[INFO] skip non existing resourceDirectory /home/alejandro/CIRRUS/hexArchDemo/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.14.0:testCompile (default-testCompile) @ hexagonal-orders ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] <<< spring-boot:3.5.5:run (default-cli) < test-compile @ hexagonal-orders <<<
+[INFO] 
+[INFO] 
+[INFO] --- spring-boot:3.5.5:run (default-cli) @ hexagonal-orders ---
+[INFO] Attaching agents: []
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.5.5)
+
+2025-09-17T11:01:14.555-04:00  INFO 42073 --- [hexagonal-orders] [           main] c.e.orders.HexagonalOrdersApplication    : Starting HexagonalOrdersApplication using Java 21.0.2 with PID 42073 (/home/alejandro/CIRRUS/hexArchDemo/target/classes started by alejandro in /home/alejandro/CIRRUS/hexArchDemo)
+2025-09-17T11:01:14.557-04:00 DEBUG 42073 --- [hexagonal-orders] [           main] c.e.orders.HexagonalOrdersApplication    : Running with Spring Boot v3.5.5, Spring v6.2.10
+2025-09-17T11:01:14.558-04:00  INFO 42073 --- [hexagonal-orders] [           main] c.e.orders.HexagonalOrdersApplication    : No active profile set, falling back to 1 default profile: "default"
+2025-09-17T11:01:14.970-04:00  INFO 42073 --- [hexagonal-orders] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-09-17T11:01:15.004-04:00  INFO 42073 --- [hexagonal-orders] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 26 ms. Found 1 JPA repository interface.
+2025-09-17T11:01:15.591-04:00  INFO 42073 --- [hexagonal-orders] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2025-09-17T11:01:15.602-04:00  INFO 42073 --- [hexagonal-orders] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-09-17T11:01:15.603-04:00  INFO 42073 --- [hexagonal-orders] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.44]
+2025-09-17T11:01:15.637-04:00  INFO 42073 --- [hexagonal-orders] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-09-17T11:01:15.638-04:00  INFO 42073 --- [hexagonal-orders] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1048 ms
+2025-09-17T11:01:15.828-04:00  INFO 42073 --- [hexagonal-orders] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-09-17T11:01:15.949-04:00  INFO 42073 --- [hexagonal-orders] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:testdb user=SA
+2025-09-17T11:01:15.950-04:00  INFO 42073 --- [hexagonal-orders] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-09-17T11:01:15.984-04:00  INFO 42073 --- [hexagonal-orders] [           main] org.flywaydb.core.FlywayExecutor         : Database: jdbc:h2:mem:testdb (H2 2.3)
+2025-09-17T11:01:16.005-04:00  INFO 42073 --- [hexagonal-orders] [           main] o.f.c.i.s.JdbcTableSchemaHistory         : Schema history table "PUBLIC"."flyway_schema_history" does not exist yet
+2025-09-17T11:01:16.007-04:00  INFO 42073 --- [hexagonal-orders] [           main] o.f.core.internal.command.DbValidate     : Successfully validated 1 migration (execution time 00:00.010s)
+2025-09-17T11:01:16.012-04:00  INFO 42073 --- [hexagonal-orders] [           main] org.flywaydb.core.Flyway                 : All configured schemas are empty; baseline operation skipped. A baseline or migration script with a lower version than the baseline version may execute if available. Check the Schemas parameter if this is not intended.
+2025-09-17T11:01:16.013-04:00  INFO 42073 --- [hexagonal-orders] [           main] o.f.c.i.s.JdbcTableSchemaHistory         : Creating Schema History table "PUBLIC"."flyway_schema_history" ...
+2025-09-17T11:01:16.048-04:00  INFO 42073 --- [hexagonal-orders] [           main] o.f.core.internal.command.DbMigrate      : Current version of schema "PUBLIC": << Empty Schema >>
+2025-09-17T11:01:16.055-04:00  INFO 42073 --- [hexagonal-orders] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "PUBLIC" to version "1 - Create orders table"
+2025-09-17T11:01:16.078-04:00  INFO 42073 --- [hexagonal-orders] [           main] o.f.core.internal.command.DbMigrate      : Successfully applied 1 migration to schema "PUBLIC", now at version v1 (execution time 00:00.011s)
+2025-09-17T11:01:16.143-04:00  INFO 42073 --- [hexagonal-orders] [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-09-17T11:01:16.174-04:00  INFO 42073 --- [hexagonal-orders] [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.26.Final
+2025-09-17T11:01:16.197-04:00  INFO 42073 --- [hexagonal-orders] [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-09-17T11:01:16.412-04:00  INFO 42073 --- [hexagonal-orders] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-09-17T11:01:16.441-04:00  WARN 42073 --- [hexagonal-orders] [           main] org.hibernate.orm.deprecation            : HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-09-17T11:01:16.451-04:00  INFO 42073 --- [hexagonal-orders] [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 2.3.232
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-09-17T11:01:17.084-04:00  INFO 42073 --- [hexagonal-orders] [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-09-17T11:01:17.098-04:00  INFO 42073 --- [hexagonal-orders] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-09-17T11:01:17.404-04:00  WARN 42073 --- [hexagonal-orders] [           main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-09-17T11:01:17.631-04:00  INFO 42073 --- [hexagonal-orders] [           main] o.s.b.a.h2.H2ConsoleAutoConfiguration    : H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:testdb'
+2025-09-17T11:01:17.691-04:00  INFO 42073 --- [hexagonal-orders] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2025-09-17T11:01:17.698-04:00  INFO 42073 --- [hexagonal-orders] [           main] c.e.orders.HexagonalOrdersApplication    : Started HexagonalOrdersApplication in 3.536 seconds (process running for 3.79)
+2025-09-17T11:01:17.700-04:00  INFO 42073 --- [hexagonal-orders] [           main] c.e.o.i.adapter.in.cli.OrderCliRunner    : 🚀 Running Hexagonal Orders Application Demo...
+2025-09-17T11:01:17.729-04:00 DEBUG 42073 --- [hexagonal-orders] [           main] org.hibernate.SQL                        : 
+    select
+        oe1_0.id,
+        oe1_0.created_at,
+        oe1_0.customer_id,
+        oe1_0.status,
+        i1_0.order_id,
+        i1_0.id,
+        i1_0.price,
+        i1_0.product_id,
+        i1_0.product_name,
+        i1_0.quantity 
+    from
+        orders oe1_0 
+    left join
+        order_items i1_0 
+            on oe1_0.id=i1_0.order_id 
+    where
+        oe1_0.id=?
+Hibernate: 
+    select
+        oe1_0.id,
+        oe1_0.created_at,
+        oe1_0.customer_id,
+        oe1_0.status,
+        i1_0.order_id,
+        i1_0.id,
+        i1_0.price,
+        i1_0.product_id,
+        i1_0.product_name,
+        i1_0.quantity 
+    from
+        orders oe1_0 
+    left join
+        order_items i1_0 
+            on oe1_0.id=i1_0.order_id 
+    where
+        oe1_0.id=?
+2025-09-17T11:01:17.763-04:00 DEBUG 42073 --- [hexagonal-orders] [           main] org.hibernate.SQL                        : 
+    insert 
+    into
+        orders
+        (created_at, customer_id, status, id) 
+    values
+        (?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        orders
+        (created_at, customer_id, status, id) 
+    values
+        (?, ?, ?, ?)
+2025-09-17T11:01:17.766-04:00 DEBUG 42073 --- [hexagonal-orders] [           main] org.hibernate.SQL                        : 
+    insert 
+    into
+        order_items
+        (order_id, price, product_id, product_name, quantity, id) 
+    values
+        (?, ?, ?, ?, ?, default)
+Hibernate: 
+    insert 
+    into
+        order_items
+        (order_id, price, product_id, product_name, quantity, id) 
+    values
+        (?, ?, ?, ?, ?, default)
+2025-09-17T11:01:17.773-04:00 DEBUG 42073 --- [hexagonal-orders] [           main] org.hibernate.SQL                        : 
+    insert 
+    into
+        order_items
+        (order_id, price, product_id, product_name, quantity, id) 
+    values
+        (?, ?, ?, ?, ?, default)
+Hibernate: 
+    insert 
+    into
+        order_items
+        (order_id, price, product_id, product_name, quantity, id) 
+    values
+        (?, ?, ?, ?, ?, default)
+2025-09-17T11:01:17.784-04:00  INFO 42073 --- [hexagonal-orders] [           main] c.e.o.i.adapter.in.cli.OrderCliRunner    : ✅ Created order: order-1758121277706-2736998f with total amount: $1059.97
+2025-09-17T11:01:17.787-04:00 DEBUG 42073 --- [hexagonal-orders] [           main] org.hibernate.SQL                        : 
+    select
+        oe1_0.id,
+        oe1_0.created_at,
+        oe1_0.customer_id,
+        oe1_0.status 
+    from
+        orders oe1_0 
+    where
+        oe1_0.id=?
+Hibernate: 
+    select
+        oe1_0.id,
+        oe1_0.created_at,
+        oe1_0.customer_id,
+        oe1_0.status 
+    from
+        orders oe1_0 
+    where
+        oe1_0.id=?
+2025-09-17T11:01:17.793-04:00 DEBUG 42073 --- [hexagonal-orders] [           main] org.hibernate.SQL                        : 
+    select
+        i1_0.order_id,
+        i1_0.id,
+        i1_0.price,
+        i1_0.product_id,
+        i1_0.product_name,
+        i1_0.quantity 
+    from
+        order_items i1_0 
+    where
+        i1_0.order_id=?
+Hibernate: 
+    select
+        i1_0.order_id,
+        i1_0.id,
+        i1_0.price,
+        i1_0.product_id,
+        i1_0.product_name,
+        i1_0.quantity 
+    from
+        order_items i1_0 
+    where
+        i1_0.order_id=?
+2025-09-17T11:01:17.797-04:00  INFO 42073 --- [hexagonal-orders] [           main] c.e.o.i.adapter.in.cli.OrderCliRunner    : 📋 Retrieved order: order-1758121277706-2736998f with status: PENDING
+2025-09-17T11:01:17.798-04:00 DEBUG 42073 --- [hexagonal-orders] [           main] org.hibernate.SQL                        : 
+    select
+        oe1_0.id,
+        oe1_0.created_at,
+        oe1_0.customer_id,
+        oe1_0.status 
+    from
+        orders oe1_0 
+    where
+        oe1_0.id=?
+Hibernate: 
+    select
+        oe1_0.id,
+        oe1_0.created_at,
+        oe1_0.customer_id,
+        oe1_0.status 
+    from
+        orders oe1_0 
+    where
+        oe1_0.id=?
+2025-09-17T11:01:17.799-04:00 DEBUG 42073 --- [hexagonal-orders] [           main] org.hibernate.SQL                        : 
+    select
+        i1_0.order_id,
+        i1_0.id,
+        i1_0.price,
+        i1_0.product_id,
+        i1_0.product_name,
+        i1_0.quantity 
+    from
+        order_items i1_0 
+    where
+        i1_0.order_id=?
+Hibernate: 
+    select
+        i1_0.order_id,
+        i1_0.id,
+        i1_0.price,
+        i1_0.product_id,
+        i1_0.product_name,
+        i1_0.quantity 
+    from
+        order_items i1_0 
+    where
+        i1_0.order_id=?
+2025-09-17T11:01:17.801-04:00  INFO 42073 --- [hexagonal-orders] [           main] c.e.o.i.a.o.payment.MockPaymentAdapter   : 💳 PAYMENT: Processing payment of $1059.97 for order order-1758121277706-2736998f
+2025-09-17T11:01:17.902-04:00  INFO 42073 --- [hexagonal-orders] [           main] c.e.o.i.a.o.payment.MockPaymentAdapter   : 💳 PAYMENT: SUCCESS
+2025-09-17T11:01:17.904-04:00 DEBUG 42073 --- [hexagonal-orders] [           main] org.hibernate.SQL                        : 
+    insert 
+    into
+        order_items
+        (order_id, price, product_id, product_name, quantity, id) 
+    values
+        (?, ?, ?, ?, ?, default)
+Hibernate: 
+    insert 
+    into
+        order_items
+        (order_id, price, product_id, product_name, quantity, id) 
+    values
+        (?, ?, ?, ?, ?, default)
+2025-09-17T11:01:17.905-04:00 DEBUG 42073 --- [hexagonal-orders] [           main] org.hibernate.SQL                        : 
+    insert 
+    into
+        order_items
+        (order_id, price, product_id, product_name, quantity, id) 
+    values
+        (?, ?, ?, ?, ?, default)
+Hibernate: 
+    insert 
+    into
+        order_items
+        (order_id, price, product_id, product_name, quantity, id) 
+    values
+        (?, ?, ?, ?, ?, default)
+2025-09-17T11:01:17.908-04:00  INFO 42073 --- [hexagonal-orders] [        async-1] c.e.o.i.a.o.n.EmailNotificationAdapter   : 📧 EMAIL: Sending order confirmation for order order-1758121277706-2736998f to customer customer-123
+2025-09-17T11:01:17.908-04:00  INFO 42073 --- [hexagonal-orders] [        async-1] c.e.o.i.a.o.n.EmailNotificationAdapter   :    Total Amount: $1059.97
+2025-09-17T11:01:17.912-04:00 DEBUG 42073 --- [hexagonal-orders] [           main] org.hibernate.SQL                        : 
+    update
+        orders 
+    set
+        created_at=?,
+        customer_id=?,
+        status=? 
+    where
+        id=?
+Hibernate: 
+    update
+        orders 
+    set
+        created_at=?,
+        customer_id=?,
+        status=? 
+    where
+        id=?
+2025-09-17T11:01:17.917-04:00  INFO 42073 --- [hexagonal-orders] [           main] c.e.o.i.adapter.in.cli.OrderCliRunner    : ✅ Confirmed order: order-1758121277706-2736998f with status: CONFIRMED
+2025-09-17T11:01:17.971-04:00 DEBUG 42073 --- [hexagonal-orders] [           main] org.hibernate.SQL                        : 
+    select
+        oe1_0.id,
+        oe1_0.created_at,
+        oe1_0.customer_id,
+        oe1_0.status 
+    from
+        orders oe1_0
+Hibernate: 
+    select
+        oe1_0.id,
+        oe1_0.created_at,
+        oe1_0.customer_id,
+        oe1_0.status 
+    from
+        orders oe1_0
+2025-09-17T11:01:17.973-04:00 DEBUG 42073 --- [hexagonal-orders] [           main] org.hibernate.SQL                        : 
+    select
+        i1_0.order_id,
+        i1_0.id,
+        i1_0.price,
+        i1_0.product_id,
+        i1_0.product_name,
+        i1_0.quantity 
+    from
+        order_items i1_0 
+    where
+        i1_0.order_id=?
+Hibernate: 
+    select
+        i1_0.order_id,
+        i1_0.id,
+        i1_0.price,
+        i1_0.product_id,
+        i1_0.product_name,
+        i1_0.quantity 
+    from
+        order_items i1_0 
+    where
+        i1_0.order_id=?
+2025-09-17T11:01:17.975-04:00  INFO 42073 --- [hexagonal-orders] [           main] c.e.o.i.adapter.in.cli.OrderCliRunner    : 📋 Total orders in system: 1
+2025-09-17T11:01:17.975-04:00  INFO 42073 --- [hexagonal-orders] [           main] c.e.o.i.adapter.in.cli.OrderCliRunner    : 🎯 Demo completed! You can now test the REST API at http://localhost:8080/api/orders
+2025-09-17T11:02:56.745-04:00  INFO 42073 --- [hexagonal-orders] [nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-09-17T11:02:56.745-04:00  INFO 42073 --- [hexagonal-orders] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-09-17T11:02:56.746-04:00  INFO 42073 --- [hexagonal-orders] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2025-09-17T11:02:56.788-04:00 DEBUG 42073 --- [hexagonal-orders] [nio-8080-exec-1] org.hibernate.SQL                        : 
+    select
+        oe1_0.id,
+        oe1_0.created_at,
+        oe1_0.customer_id,
+        oe1_0.status 
+    from
+        orders oe1_0
+Hibernate: 
+    select
+        oe1_0.id,
+        oe1_0.created_at,
+        oe1_0.customer_id,
+        oe1_0.status 
+    from
+        orders oe1_0
+2025-09-17T11:02:56.789-04:00 DEBUG 42073 --- [hexagonal-orders] [nio-8080-exec-1] org.hibernate.SQL                        : 
+    select
+        i1_0.order_id,
+        i1_0.id,
+        i1_0.price,
+        i1_0.product_id,
+        i1_0.product_name,
+        i1_0.quantity 
+    from
+        order_items i1_0 
+    where
+        i1_0.order_id=?
+Hibernate: 
+    select
+        i1_0.order_id,
+        i1_0.id,
+        i1_0.price,
+        i1_0.product_id,
+        i1_0.product_name,
+        i1_0.quantity 
+    from
+        order_items i1_0 
+    where
+        i1_0.order_id=?
+2025-09-17T11:03:30.355-04:00 DEBUG 42073 --- [hexagonal-orders] [nio-8080-exec-2] org.hibernate.SQL                        : 
+    select
+        oe1_0.id,
+        oe1_0.created_at,
+        oe1_0.customer_id,
+        oe1_0.status,
+        i1_0.order_id,
+        i1_0.id,
+        i1_0.price,
+        i1_0.product_id,
+        i1_0.product_name,
+        i1_0.quantity 
+    from
+        orders oe1_0 
+    left join
+        order_items i1_0 
+            on oe1_0.id=i1_0.order_id 
+    where
+        oe1_0.id=?
+Hibernate: 
+    select
+        oe1_0.id,
+        oe1_0.created_at,
+        oe1_0.customer_id,
+        oe1_0.status,
+        i1_0.order_id,
+        i1_0.id,
+        i1_0.price,
+        i1_0.product_id,
+        i1_0.product_name,
+        i1_0.quantity 
+    from
+        orders oe1_0 
+    left join
+        order_items i1_0 
+            on oe1_0.id=i1_0.order_id 
+    where
+        oe1_0.id=?
+2025-09-17T11:03:30.356-04:00 DEBUG 42073 --- [hexagonal-orders] [nio-8080-exec-2] org.hibernate.SQL                        : 
+    insert 
+    into
+        orders
+        (created_at, customer_id, status, id) 
+    values
+        (?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        orders
+        (created_at, customer_id, status, id) 
+    values
+        (?, ?, ?, ?)
+2025-09-17T11:03:30.357-04:00 DEBUG 42073 --- [hexagonal-orders] [nio-8080-exec-2] org.hibernate.SQL                        : 
+    insert 
+    into
+        order_items
+        (order_id, price, product_id, product_name, quantity, id) 
+    values
+        (?, ?, ?, ?, ?, default)
+Hibernate: 
+    insert 
+    into
+        order_items
+        (order_id, price, product_id, product_name, quantity, id) 
+    values
+        (?, ?, ?, ?, ?, default)
+2025-09-17T11:03:30.358-04:00 DEBUG 42073 --- [hexagonal-orders] [nio-8080-exec-2] org.hibernate.SQL                        : 
+    insert 
+    into
+        order_items
+        (order_id, price, product_id, product_name, quantity, id) 
+    values
+        (?, ?, ?, ?, ?, default)
+Hibernate: 
+    insert 
+    into
+        order_items
+        (order_id, price, product_id, product_name, quantity, id) 
+    values
+        (?, ?, ?, ?, ?, default)
+2025-09-17T11:03:57.785-04:00 DEBUG 42073 --- [hexagonal-orders] [nio-8080-exec-3] org.hibernate.SQL                        : 
+    select
+        oe1_0.id,
+        oe1_0.created_at,
+        oe1_0.customer_id,
+        oe1_0.status 
+    from
+        orders oe1_0 
+    where
+        oe1_0.id=?
+Hibernate: 
+    select
+        oe1_0.id,
+        oe1_0.created_at,
+        oe1_0.customer_id,
+        oe1_0.status 
+    from
+        orders oe1_0 
+    where
+        oe1_0.id=?
+2025-09-17T11:03:57.786-04:00 DEBUG 42073 --- [hexagonal-orders] [nio-8080-exec-3] org.hibernate.SQL                        : 
+    select
+        i1_0.order_id,
+        i1_0.id,
+        i1_0.price,
+        i1_0.product_id,
+        i1_0.product_name,
+        i1_0.quantity 
+    from
+        order_items i1_0 
+    where
+        i1_0.order_id=?
+Hibernate: 
+    select
+        i1_0.order_id,
+        i1_0.id,
+        i1_0.price,
+        i1_0.product_id,
+        i1_0.product_name,
+        i1_0.quantity 
+    from
+        order_items i1_0 
+    where
+        i1_0.order_id=?
+2025-09-17T11:03:57.786-04:00  INFO 42073 --- [hexagonal-orders] [nio-8080-exec-3] c.e.o.i.a.o.payment.MockPaymentAdapter   : 💳 PAYMENT: Processing payment of $389.98 for order order-1758121410354-bde6b3aa
+2025-09-17T11:03:57.887-04:00  INFO 42073 --- [hexagonal-orders] [nio-8080-exec-3] c.e.o.i.a.o.payment.MockPaymentAdapter   : 💳 PAYMENT: SUCCESS
+2025-09-17T11:03:57.888-04:00 DEBUG 42073 --- [hexagonal-orders] [nio-8080-exec-3] org.hibernate.SQL                        : 
+    insert 
+    into
+        order_items
+        (order_id, price, product_id, product_name, quantity, id) 
+    values
+        (?, ?, ?, ?, ?, default)
+Hibernate: 
+    insert 
+    into
+        order_items
+        (order_id, price, product_id, product_name, quantity, id) 
+    values
+        (?, ?, ?, ?, ?, default)
+2025-09-17T11:03:57.889-04:00 DEBUG 42073 --- [hexagonal-orders] [nio-8080-exec-3] org.hibernate.SQL                        : 
+    insert 
+    into
+        order_items
+        (order_id, price, product_id, product_name, quantity, id) 
+    values
+        (?, ?, ?, ?, ?, default)
+Hibernate: 
+    insert 
+    into
+        order_items
+        (order_id, price, product_id, product_name, quantity, id) 
+    values
+        (?, ?, ?, ?, ?, default)
+2025-09-17T11:03:57.890-04:00  INFO 42073 --- [hexagonal-orders] [        async-2] c.e.o.i.a.o.n.EmailNotificationAdapter   : 📧 EMAIL: Sending order confirmation for order order-1758121410354-bde6b3aa to customer customer-456
+2025-09-17T11:03:57.890-04:00  INFO 42073 --- [hexagonal-orders] [        async-2] c.e.o.i.a.o.n.EmailNotificationAdapter   :    Total Amount: $389.98
+2025-09-17T11:03:57.890-04:00 DEBUG 42073 --- [hexagonal-orders] [nio-8080-exec-3] org.hibernate.SQL                        : 
+    update
+        orders 
+    set
+        created_at=?,
+        customer_id=?,
+        status=? 
+    where
+        id=?
+Hibernate: 
+    update
+        orders 
+    set
+        created_at=?,
+        customer_id=?,
+        status=? 
+    where
+        id=?
+2025-09-17T11:04:06.448-04:00 DEBUG 42073 --- [hexagonal-orders] [nio-8080-exec-5] org.hibernate.SQL                        : 
+    select
+        oe1_0.id,
+        oe1_0.created_at,
+        oe1_0.customer_id,
+        oe1_0.status 
+    from
+        orders oe1_0
+Hibernate: 
+    select
+        oe1_0.id,
+        oe1_0.created_at,
+        oe1_0.customer_id,
+        oe1_0.status 
+    from
+        orders oe1_0
+2025-09-17T11:04:06.450-04:00 DEBUG 42073 --- [hexagonal-orders] [nio-8080-exec-5] org.hibernate.SQL                        : 
+    select
+        i1_0.order_id,
+        i1_0.id,
+        i1_0.price,
+        i1_0.product_id,
+        i1_0.product_name,
+        i1_0.quantity 
+    from
+        order_items i1_0 
+    where
+        i1_0.order_id=?
+Hibernate: 
+    select
+        i1_0.order_id,
+        i1_0.id,
+        i1_0.price,
+        i1_0.product_id,
+        i1_0.product_name,
+        i1_0.quantity 
+    from
+        order_items i1_0 
+    where
+        i1_0.order_id=?
+2025-09-17T11:04:06.453-04:00 DEBUG 42073 --- [hexagonal-orders] [nio-8080-exec-5] org.hibernate.SQL                        : 
+    select
+        i1_0.order_id,
+        i1_0.id,
+        i1_0.price,
+        i1_0.product_id,
+        i1_0.product_name,
+        i1_0.quantity 
+    from
+        order_items i1_0 
+    where
+        i1_0.order_id=?
+Hibernate: 
+    select
+        i1_0.order_id,
+        i1_0.id,
+        i1_0.price,
+        i1_0.product_id,
+        i1_0.product_name,
+        i1_0.quantity 
+    from
+        order_items i1_0 
+    where
+        i1_0.order_id=?
+2025-09-17T11:04:29.638-04:00 DEBUG 42073 --- [hexagonal-orders] [nio-8080-exec-7] org.hibernate.SQL                        : 
+    select
+        oe1_0.id,
+        oe1_0.created_at,
+        oe1_0.customer_id,
+        oe1_0.status 
+    from
+        orders oe1_0 
+    where
+        oe1_0.id=?
+Hibernate: 
+    select
+        oe1_0.id,
+        oe1_0.created_at,
+        oe1_0.customer_id,
+        oe1_0.status 
+    from
+        orders oe1_0 
+    where
+        oe1_0.id=?
+2025-09-17T11:04:29.642-04:00  WARN 42073 --- [hexagonal-orders] [nio-8080-exec-7] c.e.o.s.e.GlobalExceptionHandler         : Order not found: Order not found with id: non-existent-order
+2025-09-17T11:06:11.649-04:00  INFO 42073 --- [hexagonal-orders] [ionShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-09-17T11:06:11.653-04:00  INFO 42073 --- [hexagonal-orders] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-09-17T11:06:11.656-04:00  INFO 42073 --- [hexagonal-orders] [ionShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-09-17T11:06:11.657-04:00  INFO 42073 --- [hexagonal-orders] [ionShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-09-17T11:06:11.659-04:00  INFO 42073 --- [hexagonal-orders] [ionShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
